@@ -1,0 +1,264 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Asus\\source\\repos\\CrudShenmi\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A507B7A4-B957-4A3F-9FCC-3DF79F2DE02B}|CrudShenmi\\CrudShenmi.csproj|c:\\users\\asus\\source\\repos\\crudshenmi\\crudshenmi\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A507B7A4-B957-4A3F-9FCC-3DF79F2DE02B}|CrudShenmi\\CrudShenmi.csproj|solutionrelative:crudshenmi\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A507B7A4-B957-4A3F-9FCC-3DF79F2DE02B}|CrudShenmi\\CrudShenmi.csproj|c:\\users\\asus\\source\\repos\\crudshenmi\\crudshenmi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A507B7A4-B957-4A3F-9FCC-3DF79F2DE02B}|CrudShenmi\\CrudShenmi.csproj|solutionrelative:crudshenmi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A507B7A4-B957-4A3F-9FCC-3DF79F2DE02B}|CrudShenmi\\CrudShenmi.csproj|c:\\users\\asus\\source\\repos\\crudshenmi\\crudshenmi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A507B7A4-B957-4A3F-9FCC-3DF79F2DE02B}|CrudShenmi\\CrudShenmi.csproj|solutionrelative:crudshenmi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A507B7A4-B957-4A3F-9FCC-3DF79F2DE02B}|CrudShenmi\\CrudShenmi.csproj|c:\\users\\asus\\source\\repos\\crudshenmi\\crudshenmi\\models\\jugador.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A507B7A4-B957-4A3F-9FCC-3DF79F2DE02B}|CrudShenmi\\CrudShenmi.csproj|solutionrelative:crudshenmi\\models\\jugador.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A507B7A4-B957-4A3F-9FCC-3DF79F2DE02B}|CrudShenmi\\CrudShenmi.csproj|c:\\users\\asus\\source\\repos\\crudshenmi\\crudshenmi\\controllers\\usuarioscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A507B7A4-B957-4A3F-9FCC-3DF79F2DE02B}|CrudShenmi\\CrudShenmi.csproj|solutionrelative:crudshenmi\\controllers\\usuarioscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A507B7A4-B957-4A3F-9FCC-3DF79F2DE02B}|CrudShenmi\\CrudShenmi.csproj|c:\\users\\asus\\source\\repos\\crudshenmi\\crudshenmi\\data\\applicationuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A507B7A4-B957-4A3F-9FCC-3DF79F2DE02B}|CrudShenmi\\CrudShenmi.csproj|solutionrelative:crudshenmi\\data\\applicationuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A507B7A4-B957-4A3F-9FCC-3DF79F2DE02B}|CrudShenmi\\CrudShenmi.csproj|c:\\users\\asus\\source\\repos\\crudshenmi\\crudshenmi\\models\\usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A507B7A4-B957-4A3F-9FCC-3DF79F2DE02B}|CrudShenmi\\CrudShenmi.csproj|solutionrelative:crudshenmi\\models\\usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A507B7A4-B957-4A3F-9FCC-3DF79F2DE02B}|CrudShenmi\\CrudShenmi.csproj|c:\\users\\asus\\source\\repos\\crudshenmi\\crudshenmi\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A507B7A4-B957-4A3F-9FCC-3DF79F2DE02B}|CrudShenmi\\CrudShenmi.csproj|solutionrelative:crudshenmi\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A507B7A4-B957-4A3F-9FCC-3DF79F2DE02B}|CrudShenmi\\CrudShenmi.csproj|c:\\users\\asus\\source\\repos\\crudshenmi\\crudshenmi\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A507B7A4-B957-4A3F-9FCC-3DF79F2DE02B}|CrudShenmi\\CrudShenmi.csproj|solutionrelative:crudshenmi\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A507B7A4-B957-4A3F-9FCC-3DF79F2DE02B}|CrudShenmi\\CrudShenmi.csproj|c:\\users\\asus\\source\\repos\\crudshenmi\\crudshenmi\\crudshenmi.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{A507B7A4-B957-4A3F-9FCC-3DF79F2DE02B}|CrudShenmi\\CrudShenmi.csproj|solutionrelative:crudshenmi\\crudshenmi.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A507B7A4-B957-4A3F-9FCC-3DF79F2DE02B}|CrudShenmi\\CrudShenmi.csproj|c:\\users\\asus\\source\\repos\\crudshenmi\\crudshenmi\\models\\nivele.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A507B7A4-B957-4A3F-9FCC-3DF79F2DE02B}|CrudShenmi\\CrudShenmi.csproj|solutionrelative:crudshenmi\\models\\nivele.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A507B7A4-B957-4A3F-9FCC-3DF79F2DE02B}|CrudShenmi\\CrudShenmi.csproj|c:\\users\\asus\\source\\repos\\crudshenmi\\crudshenmi\\scaffoldingreadme.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{A507B7A4-B957-4A3F-9FCC-3DF79F2DE02B}|CrudShenmi\\CrudShenmi.csproj|solutionrelative:crudshenmi\\scaffoldingreadme.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A507B7A4-B957-4A3F-9FCC-3DF79F2DE02B}|CrudShenmi\\CrudShenmi.csproj|c:\\users\\asus\\source\\repos\\crudshenmi\\crudshenmi\\crudshenmi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{A507B7A4-B957-4A3F-9FCC-3DF79F2DE02B}|CrudShenmi\\CrudShenmi.csproj|solutionrelative:crudshenmi\\crudshenmi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A507B7A4-B957-4A3F-9FCC-3DF79F2DE02B}|CrudShenmi\\CrudShenmi.csproj|c:\\users\\asus\\source\\repos\\crudshenmi\\crudshenmi\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A507B7A4-B957-4A3F-9FCC-3DF79F2DE02B}|CrudShenmi\\CrudShenmi.csproj|solutionrelative:crudshenmi\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A507B7A4-B957-4A3F-9FCC-3DF79F2DE02B}|CrudShenmi\\CrudShenmi.csproj|c:\\users\\asus\\source\\repos\\crudshenmi\\crudshenmi\\migrations\\20251202000214_createidentityschema.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A507B7A4-B957-4A3F-9FCC-3DF79F2DE02B}|CrudShenmi\\CrudShenmi.csproj|solutionrelative:crudshenmi\\migrations\\20251202000214_createidentityschema.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\source\\repos\\CrudShenmi\\CrudShenmi\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "CrudShenmi\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\Asus\\source\\repos\\CrudShenmi\\CrudShenmi\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "CrudShenmi\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAuwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T02:12:08.299Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Jugador.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\source\\repos\\CrudShenmi\\CrudShenmi\\Models\\Jugador.cs",
+              "RelativeDocumentMoniker": "CrudShenmi\\Models\\Jugador.cs",
+              "ToolTip": "C:\\Users\\Asus\\source\\repos\\CrudShenmi\\CrudShenmi\\Models\\Jugador.cs",
+              "RelativeToolTip": "CrudShenmi\\Models\\Jugador.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T02:01:22.045Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\Asus\\source\\repos\\CrudShenmi\\CrudShenmi\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "CrudShenmi\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\Asus\\source\\repos\\CrudShenmi\\CrudShenmi\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "CrudShenmi\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAmwBoAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-02T00:38:38.108Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ScaffoldingReadMe.txt",
+              "DocumentMoniker": "C:\\Users\\Asus\\source\\repos\\CrudShenmi\\CrudShenmi\\ScaffoldingReadMe.txt",
+              "RelativeDocumentMoniker": "CrudShenmi\\ScaffoldingReadMe.txt",
+              "ToolTip": "C:\\Users\\Asus\\source\\repos\\CrudShenmi\\CrudShenmi\\ScaffoldingReadMe.txt",
+              "RelativeToolTip": "CrudShenmi\\ScaffoldingReadMe.txt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2025-12-02T00:20:08.717Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "20251202000214_CreateIdentitySchema.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\source\\repos\\CrudShenmi\\CrudShenmi\\Migrations\\20251202000214_CreateIdentitySchema.cs",
+              "RelativeDocumentMoniker": "CrudShenmi\\Migrations\\20251202000214_CreateIdentitySchema.cs",
+              "ToolTip": "C:\\Users\\Asus\\source\\repos\\CrudShenmi\\CrudShenmi\\Migrations\\20251202000214_CreateIdentitySchema.cs",
+              "RelativeToolTip": "CrudShenmi\\Migrations\\20251202000214_CreateIdentitySchema.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T00:02:14.829Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ApplicationUser.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\source\\repos\\CrudShenmi\\CrudShenmi\\Data\\ApplicationUser.cs",
+              "RelativeDocumentMoniker": "CrudShenmi\\Data\\ApplicationUser.cs",
+              "ToolTip": "C:\\Users\\Asus\\source\\repos\\CrudShenmi\\CrudShenmi\\Data\\ApplicationUser.cs",
+              "RelativeToolTip": "CrudShenmi\\Data\\ApplicationUser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-28T01:51:04.306Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\source\\repos\\CrudShenmi\\CrudShenmi\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "CrudShenmi\\Data\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\Asus\\source\\repos\\CrudShenmi\\CrudShenmi\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "CrudShenmi\\Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-28T01:50:40.915Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "CrudShenmi.csproj",
+              "DocumentMoniker": "C:\\Users\\Asus\\source\\repos\\CrudShenmi\\CrudShenmi\\CrudShenmi.csproj",
+              "RelativeDocumentMoniker": "CrudShenmi\\CrudShenmi.csproj",
+              "ToolTip": "C:\\Users\\Asus\\source\\repos\\CrudShenmi\\CrudShenmi\\CrudShenmi.csproj",
+              "RelativeToolTip": "CrudShenmi\\CrudShenmi.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-28T01:42:58.378Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\Asus\\source\\repos\\CrudShenmi\\CrudShenmi\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "CrudShenmi\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\Asus\\source\\repos\\CrudShenmi\\CrudShenmi\\Properties\\launchSettings.json",
+              "RelativeToolTip": "CrudShenmi\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-28T01:42:38.967Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "CrudShenmi",
+              "DocumentMoniker": "C:\\Users\\Asus\\source\\repos\\CrudShenmi\\CrudShenmi\\CrudShenmi.csproj",
+              "RelativeDocumentMoniker": "CrudShenmi\\CrudShenmi.csproj",
+              "ToolTip": "C:\\Users\\Asus\\source\\repos\\CrudShenmi\\CrudShenmi\\CrudShenmi.csproj",
+              "RelativeToolTip": "CrudShenmi\\CrudShenmi.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-28T01:42:37.751Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Nivele.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\source\\repos\\CrudShenmi\\CrudShenmi\\Models\\Nivele.cs",
+              "RelativeDocumentMoniker": "CrudShenmi\\Models\\Nivele.cs",
+              "ToolTip": "C:\\Users\\Asus\\source\\repos\\CrudShenmi\\CrudShenmi\\Models\\Nivele.cs",
+              "RelativeToolTip": "CrudShenmi\\Models\\Nivele.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-28T00:25:19.846Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "UsuariosController.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\source\\repos\\CrudShenmi\\CrudShenmi\\Controllers\\UsuariosController.cs",
+              "RelativeDocumentMoniker": "CrudShenmi\\Controllers\\UsuariosController.cs",
+              "ToolTip": "C:\\Users\\Asus\\source\\repos\\CrudShenmi\\CrudShenmi\\Controllers\\UsuariosController.cs",
+              "RelativeToolTip": "CrudShenmi\\Controllers\\UsuariosController.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAADwvyEAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-28T00:05:17.865Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Usuario.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\source\\repos\\CrudShenmi\\CrudShenmi\\Models\\Usuario.cs",
+              "RelativeDocumentMoniker": "CrudShenmi\\Models\\Usuario.cs",
+              "ToolTip": "C:\\Users\\Asus\\source\\repos\\CrudShenmi\\CrudShenmi\\Models\\Usuario.cs",
+              "RelativeToolTip": "CrudShenmi\\Models\\Usuario.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAxwA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T23:57:32.48Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\source\\repos\\CrudShenmi\\CrudShenmi\\Program.cs",
+              "RelativeDocumentMoniker": "CrudShenmi\\Program.cs",
+              "ToolTip": "C:\\Users\\Asus\\source\\repos\\CrudShenmi\\CrudShenmi\\Program.cs",
+              "RelativeToolTip": "CrudShenmi\\Program.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAA4AAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T23:44:13.621Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Asus\\source\\repos\\CrudShenmi\\CrudShenmi\\appsettings.json",
+              "RelativeDocumentMoniker": "CrudShenmi\\appsettings.json",
+              "ToolTip": "C:\\Users\\Asus\\source\\repos\\CrudShenmi\\CrudShenmi\\appsettings.json",
+              "RelativeToolTip": "CrudShenmi\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-27T23:43:27.562Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
